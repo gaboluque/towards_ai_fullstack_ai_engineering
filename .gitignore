@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+coverage/
+dist/
+src/basic_rag/storage/
+.idea/
+chroma_data/
+src/**/chroma.sqlite3
+src/chroma_db/*-*-*-*-*/
+src/lang_chain/*-*-*-*-*/
