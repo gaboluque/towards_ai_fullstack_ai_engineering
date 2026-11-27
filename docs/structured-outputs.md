@@ -2,8 +2,8 @@
 
 Code: `src/structured_outputs/` (`books.js`, `paper_schema.js`, `extract_pdf.js`, `arxiv_api.js`).
 Run: `node src/structured_outputs/books.js`, `... extract_pdf.js`, `... arxiv_api.js`.
-The sample PDF (`pdfs/2407.07858v1.pdf`, arXiv 2407.07858) is not committed; download it from
-`https://arxiv.org/pdf/2407.07858v1`.
+The sample PDF (`pdfs/2407.07858v1.pdf`, arXiv 2407.07858) is committed; to fetch another paper
+use `https://arxiv.org/pdf/<id>` and pass its path to `extract_pdf.js`.
 
 ## What and why
 
