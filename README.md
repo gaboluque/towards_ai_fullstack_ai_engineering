@@ -16,20 +16,21 @@ please enroll to follow the lessons.
 
 ## Lessons so far
 
-| Folder | Topic | Notes |
-|---|---|---|
-| `src/basic_rag` | Basic RAG with LlamaIndex (14-article dataset) | |
-| `src/chroma_db` | Same RAG on a Chroma vector store | |
-| `src/ingestion_pipeline` | Ingestion pipeline (transformations, caching) | |
-| `src/lang_chain` | RAG with LangChain JS | |
-| `src/rag_evaluation` | Retrieval and generation evaluation | [retrieval](docs/rag-retrieval-evaluation-metrics.md), [generation](docs/rag-generation-evaluation-metrics.md) |
-| `src/open_source_llms` | Open-source LLM inference (Together) | [doc](docs/open-source-llm-inference-platforms.md) |
-| `src/web_scraping` | fetch + Readability, Playwright crawl, RAG | [doc](docs/web-scraping-for-rag.md) |
-| `src/perplexity_api` | Perplexity (Sonar) research pipeline to CSV | [doc](docs/perplexity-web-api.md) |
-| `src/web_search` | Agent + Tavily search, search-then-index | [doc](docs/web-search-api.md) |
-| `src/structured_outputs` | Schema-enforced JSON, PDF extraction, arXiv API | [doc](docs/structured-outputs.md) |
-| `src/llamaparse` | LlamaParse markdown and JSON parsing | [doc](docs/llamaparse.md) |
-| `src/ai_tutor_dataset` | The larger AI Tutor dataset, filtering, tagging | [doc](docs/ai-tutor-dataset.md) |
+| Folder                   | Topic                                           | Notes                                                                                                          |
+|--------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| `src/basic_rag`          | Basic RAG with LlamaIndex (14-article dataset)  |                                                                                                                |
+| `src/chroma_db`          | Same RAG on a Chroma vector store               |                                                                                                                |
+| `src/ingestion_pipeline` | Ingestion pipeline (transformations, caching)   |                                                                                                                |
+| `src/lang_chain`         | RAG with LangChain JS                           |                                                                                                                |
+| `src/rag_evaluation`     | Retrieval and generation evaluation             | [retrieval](docs/rag-retrieval-evaluation-metrics.md), [generation](docs/rag-generation-evaluation-metrics.md) |
+| `src/open_source_llms`   | Open-source LLM inference (Together)            | [doc](docs/open-source-llm-inference-platforms.md)                                                             |
+| `src/web_scraping`       | fetch + Readability, Playwright crawl, RAG      | [doc](docs/web-scraping-for-rag.md)                                                                            |
+| `src/perplexity_api`     | Perplexity (Sonar) research pipeline to CSV     | [doc](docs/perplexity-web-api.md)                                                                              |
+| `src/web_search`         | Agent + Tavily search, search-then-index        | [doc](docs/web-search-api.md)                                                                                  |
+| `src/structured_outputs` | Schema-enforced JSON, PDF extraction, arXiv API | [doc](docs/structured-outputs.md)                                                                              |
+| `src/llamaparse`         | LlamaParse markdown and JSON parsing            | [doc](docs/llamaparse.md)                                                                                      |
+| `src/ai_tutor_dataset`   | The larger AI Tutor dataset, filtering, tagging | [doc](docs/ai-tutor-dataset.md)                                                                                |
+| `src/more_chunks`        | More retrieved chunks (top-k) experiment        | [doc](docs/more-chunks-in-context.md)                                                                          |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md).

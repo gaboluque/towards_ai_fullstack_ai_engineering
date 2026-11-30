@@ -12,3 +12,4 @@ chroma_data/
 src/**/chroma.sqlite3
 src/chroma_db/*-*-*-*-*/
 src/lang_chain/*-*-*-*-*/
+src/more_chunks/storage/
