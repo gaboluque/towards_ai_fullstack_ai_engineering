@@ -19,7 +19,7 @@ usually has the answer, extra chunks add nothing; if similarity search struggles
 ## What we built
 
 - `build_index.js`: loads the AI Tutor dataset (762 docs) into `Document`s with metadata
-  (url for the LLM, title for the embedder), splits with `TokenTextSplitter` (512 tokens, overlap 128),
+  (url for the LLM, title for the embedder), splits into 512-token chunks with overlap 128 (`SentenceSplitter`, 5,203 chunks),
   embeds with `text-embedding-3-small`, saves a local index.
   The course also runs LLM extractors (questions, summaries, keywords) on every chunk (about 2 hours
   in their run). We skipped that, because it does not change this experiment.
@@ -30,21 +30,24 @@ usually has the answer, extra chunks add nothing; if similarity search struggles
 
 | k | latency | context (words) | distinct docs | answer (words) |
 |---|---|---|---|---|
-| 2 | 9.8s | 640 | 2 | 139 |
-| 5 | 10.5s | 1,409 | 3 | 169 |
-| 10 | 9.9s | 2,755 | 5 | 190 |
-| 20 | 8.4s | 5,211 | 8 | 236 |
-| 30 | 6.9s | 7,131 | 10 | 314 |
+| 2 | 7.2s | 352 | 1 | 148 |
+| 5 | 9.7s | 1,196 | 3 | 186 |
+| 10 | 30.7s (outlier) | 2,479 | 5 | 245 |
+| 20 | 11.7s | 4,959 | 7 | 208 |
+| 30 | 11.3s | 6,868 | 9 | 300 |
 
 What I read from it:
-- Context grows linearly with k (so input cost does too).
-- At k=2 the answer was already correct. Higher k gave longer, more structured answers
-  (components, workflow, benefits), but no new core idea. The course saw the same: about 10 chunks
-  was enough, and 30 was similar.
-- Latency did **not** rise with k here. It is noisy (one run, shared API, and the response length
-  matters), so do not conclude that big contexts are free. Input tokens are what you pay for.
-- `distinctDocs` rises (2 to 10): more chunks means more sources, which also means more chances for
-  noise. One question cannot tell us if that helped.
+- Context grows roughly linearly with k (so input cost does too).
+- At k=2 the answer was already correct. Higher k gave longer, more structured answers, but no new core
+  idea. The course saw the same: about 10 chunks was enough.
+- Latency is noisy (a 30 s one-off at k=10), so do not read anything into it. Input tokens are what you pay for.
+- `distinctDocs` rises (1 to 9): more chunks means more sources, so more chances for noise, too.
+
+**Correction (found later):** the first version of this lesson ran on an index that was NOT 512/128.
+In this LlamaIndex.TS version, `VectorStoreIndex.fromDocuments` silently ignores both a `transformations`
+option and `Settings.chunkSize` (it produced 6,162 default-sized chunks whatever we set). `build_index.js`
+now splits explicitly and builds the index from nodes; the numbers above are from the rebuilt index.
+The picture did not change. Lesson: **always check the chunk count** of the index you built.
 
 ## Caveats
 

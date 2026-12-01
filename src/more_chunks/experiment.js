@@ -33,15 +33,15 @@ for (const k of ks) {
 console.log("\nSummary for:", question);
 console.table(rows);
 
-/* Results (question "Explain how RAG works?", gemini-3.8-flash, 512/128 chunks, 760 docs):
+/* Results (question "Explain how RAG works?", gemini-3.8-flash, SentenceSplitter 512/128 -> 5,203 chunks):
    k   latency  context(words)  distinct docs  answer(words)
-   2    9.8s        640            2              139
-   5   10.5s       1409            3              169
-   10   9.9s       2755            5              190
-   20   8.4s       5211            8              236
-   30   6.9s       7131           10              314
-   Context grows linearly with k. Answers get longer and more structured (k=30 adds a components
-   section and benefits), but the core story (retriever + generator, joint fine-tuning, fewer
-   hallucinations) is already complete at k=2 to 5. Latency was noisy and did NOT rise with k here
-   (one run each, shared API); the cost that does rise for sure is input tokens.
+   2    7.2s        352            1              148
+   5    9.7s       1196            3              186
+   10  30.7s*      2479            5              245      (*one-off slow call)
+   20  11.7s       4959            7              208
+   30  11.3s       6868            9              300
+   Context grows ~linearly with k. The core answer (retriever + generator, joint fine-tuning,
+   fewer hallucinations) is already there at k=2 to 5; larger k mostly adds length and structure.
+   Latency is noisy (a 30 s outlier at k=10 in a single run), so it says little about k.
+   (An earlier run on a mis-built index gave the same picture; see docs/more-chunks-in-context.md.)
 */

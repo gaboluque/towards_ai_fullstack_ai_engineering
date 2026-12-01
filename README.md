@@ -31,6 +31,8 @@ please enroll to follow the lessons.
 | `src/llamaparse`         | LlamaParse markdown and JSON parsing            | [doc](docs/llamaparse.md)                                                                                      |
 | `src/ai_tutor_dataset`   | The larger AI Tutor dataset, filtering, tagging | [doc](docs/ai-tutor-dataset.md)                                                                                |
 | `src/more_chunks`        | More retrieved chunks (top-k) experiment        | [doc](docs/more-chunks-in-context.md)                                                                          |
+| `src/llm_judge`          | LLM-as-a-judge reranking of retrieved chunks    | [doc](docs/llm-as-a-judge-ranking-chunks.md)                                                                   |
+| `src/rag_tuning`         | Measuring RAG knobs (chunk size, top-k, judge)   | [doc](docs/measuring-rag-knobs.md)                                                                             |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md).

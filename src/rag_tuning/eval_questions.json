@@ -1,0 +1,362 @@
+[
+ {
+  "id": "004bd204-9fe2-451b-8254-bd20b3273963",
+  "question": "How does the Wav2Vec2Phoneme model perform zero-shot cross-lingual phoneme recognition and what decoding steps are required to convert its CTC outputs into words?",
+  "docId": "cd06f38c-0b18-5145-8c71-d46f267c1739",
+  "source": "transformers"
+ },
+ {
+  "id": "7c0bb917-2952-47c4-a9ed-d08eda45dbe8",
+  "question": "How do changing the number of retrieved chunks (k) and chunk size affect retrieval recall, context precision, and generator faithfulness in RAG systems according to the reported experiments?",
+  "docId": "eaced352-6e70-507b-8b1d-80e5ae1fad60",
+  "source": "Arxiv: 2408.08067"
+ },
+ {
+  "id": "33262c43-4ace-4557-a6da-27a2436f76b7",
+  "question": "Why is the `torchscript` flag required when exporting Transformer language models to TorchScript, and what are the implications for tied weights and subsequent training?",
+  "docId": "ed33a6c6-f310-5973-9214-f2cab96ac9bb",
+  "source": "transformers"
+ },
+ {
+  "id": "29611083-03e2-4cd3-9bde-d388bce75e6f",
+  "question": "How does LlamaIndex perform auto-retrieval with a Weaviate vector database, and how are metadata filters and a semantic query inferred and executed using an LLM like GPT-4?",
+  "docId": "9bdeb6c5-da9c-5f58-a3fc-a1bf6eaaf36c",
+  "source": "llama_index"
+ },
+ {
+  "id": "2be9dd82-b78f-480b-af08-0477bde1356a",
+  "question": "Which papers and preprints are cited in the bibliography excerpt covering topics such as retrieval-augmented generation, evaluation metrics (like BLEU), BM25, and GPT-4 technical report?",
+  "docId": "931bf959-0a8e-520d-b16f-60a5fb8a50ad",
+  "source": "Arxiv: 2408.08067"
+ },
+ {
+  "id": "8babcf27-fea9-45a0-945d-70b4d1fa485c",
+  "question": "What optimizations can speed up GPU inference for large Transformer models, and which models currently support FlashAttention-2?",
+  "docId": "b505dd20-d1e3-5db1-8e50-f5b0fa910c06",
+  "source": "transformers"
+ },
+ {
+  "id": "132904c0-d5e8-43b1-96fb-ffbd00ceacb1",
+  "question": "What is the amount of the \"Power Unit Cost Cap\" expressed in USD, GBP, and EUR, and on which page(s) is this stated?",
+  "docId": "d3f84078-427c-591d-8636-02e6fd01b23f",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "749865a9-1dbd-40e9-b60c-673b5807936b",
+  "question": "What were earlier names for Britain (Great Britain), such as Albion, Pretannike/Priteni, or Prydain, used before the name 'Britain' became common?",
+  "docId": "56790c37-7e72-5e34-8b73-b7ee923fca2d",
+  "source": "Arxiv: 2407.08223"
+ },
+ {
+  "id": "43d77e7a-2363-42ce-954d-4b3e191e8786",
+  "question": "How does Low-Rank Adaptation (LoRA) reduce training memory and time when fine-tuning large image classification models, and which LoRA variants does the PEFT library support?",
+  "docId": "75e6f438-93fa-57e4-8db5-c1aa7a0b4354",
+  "source": "peft"
+ },
+ {
+  "id": "0faec1c8-785d-4b32-8ae7-2663162fe172",
+  "question": "How can I use the BestOfNSampler in trl.extras to generate higher-quality outputs for a batch of tokenized queries, including how to provide a reward function, set sample size, choose the number of top candidates, and supply a GenerationConfig?",
+  "docId": "df436788-78f8-57cf-8ffb-db92bd8bf853",
+  "source": "trl"
+ },
+ {
+  "id": "e8eac0b4-59a3-4512-a222-d3cdba8384d4",
+  "question": "How does prompt tuning differ from GPT-3’s discrete few‑shot prompting and from full model tuning, and what advantages does it offer for large frozen language models?",
+  "docId": "14fb12f2-839f-568c-b74e-e522d45d108e",
+  "source": "peft"
+ },
+ {
+  "id": "c592e20c-4851-4b52-974f-a647902e22aa",
+  "question": "How can a U-Net architecture be used for image inpainting as a less computationally intensive alternative to diffusion models, and what does the model actually generate when restoring missing image regions?",
+  "docId": "6788bf18-057b-5389-97cf-ad0e097ad8e8",
+  "source": "tai_blog"
+ },
+ {
+  "id": "2872fa5a-15ce-4f85-9cde-5ebf781c5bf5",
+  "question": "How can I use the trim_messages utility to keep only the last tokens of a message list (optionally preserving the system message and allowing partial messages) when trimming to a model's context window?",
+  "docId": "924f0ea4-b85b-5aa4-802f-8d1c4a3318a4",
+  "source": "langchain"
+ },
+ {
+  "id": "e4734fcb-8156-4f7e-8048-72fdfb4d3d88",
+  "question": "How do you define hyperparameter search spaces for different backends (Optuna, SigOpt, Ray Tune, and W&B) when using the Hugging Face Transformers Trainer.hyperparameter_search API?",
+  "docId": "31d14922-48ca-5673-8e3f-1385ef2fdf87",
+  "source": "transformers"
+ },
+ {
+  "id": "be10f452-b39e-4247-a8cc-879fc31deeee",
+  "question": "What is LayerNorm Tuning (LN Tuning) and how does it reduce trainable parameters and GPU memory while achieving strong performance when adapting large language models to multi-modal tasks?",
+  "docId": "b6871572-5345-50a6-ae09-198e3c7e3e1f",
+  "source": "peft"
+ },
+ {
+  "id": "a4f7dbd6-8b3d-4bdc-b860-61144af893ae",
+  "question": "What are the risks and recommended practices for using LLMs as judges in validation, and how should testing, security, prompt-change regression, and feedback loops (including RLHF) be handled when deploying generative AI chatbots?",
+  "docId": "4f6f44a7-319a-53c1-a230-a821faa97cb1",
+  "source": "Arxiv: 2407.07858"
+ },
+ {
+  "id": "2b997556-5a4d-4821-8ea4-2a8f02d792eb",
+  "question": "How do you fine-tune DistilRoBERTa on the r/askscience subset of the ELI5 dataset for masked language modeling and prepare the dataset using the 🤗 Datasets library?",
+  "docId": "b372b6aa-2dc2-538f-b728-1c0bbe6908af",
+  "source": "transformers"
+ },
+ {
+  "id": "df02a0cd-1fae-4fee-801c-5ac6699dcfba",
+  "question": "How can I apply Qdrant SDK filters (e.g., require fruit='apple' and city='Tokyo' OR fruit='grape' and city='Toronto') when creating a Retriever with Llama-Index's QdrantVectorStore?",
+  "docId": "4503559a-cad2-503c-88f2-a21d8b461878",
+  "source": "llama_index"
+ },
+ {
+  "id": "9463ff8a-fe25-4002-a97d-2138958dd0fd",
+  "question": "How does the Taylor series approximate a function near a point a, and how is it applied in examples like e^x expansion and simplifying pendulum motion or control systems?",
+  "docId": "4401b977-d995-5bf9-a0cb-487574010e52",
+  "source": "tai_blog"
+ },
+ {
+  "id": "0d81587d-3da7-4808-9d00-db46928fd953",
+  "question": "What dataset format and column name does PPOTrainer expect when training a language model with PPO (and how are rewards obtained during training)?",
+  "docId": "ba0be04c-7bf3-5c1a-b368-5552ca3dcde2",
+  "source": "trl"
+ },
+ {
+  "id": "2754f35d-c786-4072-9297-b09c2d128536",
+  "question": "How can you reorder retrieved documents so the most relevant items appear at the beginning and end (and the least relevant items in the middle) to mitigate the 'lost in the middle' effect in RAG applications?",
+  "docId": "c04843cf-e02d-5099-a3fa-000aab74c174",
+  "source": "langchain"
+ },
+ {
+  "id": "ff41cb0d-01e1-45f1-a4ea-bb537618c3a3",
+  "question": "How can I obtain token usage (input_tokens, output_tokens, total_tokens) from LangChain ChatModel responses using AIMessage.usage_metadata and AIMessage.response_metadata for providers like OpenAI and Anthropic?",
+  "docId": "b7fcf6fd-f727-58c5-9d98-13cdca4bf2c9",
+  "source": "langchain"
+ },
+ {
+  "id": "c9c478af-9ec7-4c6c-b9b4-ca4f76a2d9e5",
+  "question": "For which language was PhoBERT pre-trained, and how does it compare to the multilingual XLM-R model on Vietnamese NLP tasks?",
+  "docId": "0939b6c4-df8a-59e2-af91-c33520265c62",
+  "source": "transformers"
+ },
+ {
+  "id": "2f532612-a6b0-4c43-b635-58d9764a3816",
+  "question": "How does LLaMA-Adapter inject instructional prompts into a frozen LLaMA model while preserving its pre-trained knowledge?",
+  "docId": "4b8e6afd-30db-5964-b806-4d34b97e5433",
+  "source": "peft"
+ },
+ {
+  "id": "a82d407d-0293-4b00-ab0d-919987a79f6a",
+  "question": "What are the main steps outlined for building a simple GPT-2 model from scratch, including the initial focus for preprocessing the dataset?",
+  "docId": "81c76f41-3f56-5c1f-81cd-87c67fa7c3e4",
+  "source": "tai_blog"
+ },
+ {
+  "id": "170c2e26-472d-4e21-85a6-531a0d04f7e9",
+  "question": "What are the three pre-training objectives used by LayoutLMv3 and how does its image preprocessing differ from LayoutLMv2?",
+  "docId": "b1da66e4-6cc0-55b0-a724-dbea071bb38d",
+  "source": "transformers"
+ },
+ {
+  "id": "565c1bae-14ce-44f1-b9f9-cc6129eaf025",
+  "question": "What is the purpose of the tests_fetcher.py utility in the Transformers repo and how does it determine which tests to run for a pull request?",
+  "docId": "00778e76-05a3-5e18-a42b-d9c0d1af6f4c",
+  "source": "transformers"
+ },
+ {
+  "id": "524ecc2b-69bc-494f-91ec-d90999afdc1d",
+  "question": "What components make up the X-CLIP model and how does it adapt CLIP for video recognition?",
+  "docId": "d5043a33-3476-5520-a5a9-547da9a075c4",
+  "source": "transformers"
+ },
+ {
+  "id": "fa3a20dd-c520-48e9-b3ed-6f23685fd899",
+  "question": "What are the key production and scalability features of TensorFlow that make it suitable for deployment, such as TFX and TensorFlow Serving?",
+  "docId": "9c7aee59-5799-5104-8b9e-9653aab11b22",
+  "source": "tai_blog"
+ },
+ {
+  "id": "78e71bcc-b844-467f-a83b-becd3b866d2c",
+  "question": "How can K-Means clustering and GPT-3 be combined to generate human-readable labels for unlabeled transaction data using precomputed embeddings?",
+  "docId": "e9a488b3-8498-5c5d-8209-3eaa9187b40c",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "7c9c0941-6487-4159-999f-46fd74a52cc2",
+  "question": "What are the differences between ROUGE, BLEU, and BertScore in how they evaluate generated text, and how does the 'LLM as a Judge' approach complement these metrics?",
+  "docId": "09e6dfcb-7fe1-51ff-ae68-bdf6551eecfa",
+  "source": "Arxiv: 2405.07437"
+ },
+ {
+  "id": "0319b157-08d6-4846-be13-77602a140066",
+  "question": "Why does the writer argue that you shouldn’t automate tasks you haven’t done yourself, and what problems result from automating without deep understanding?",
+  "docId": "cbe1b4cd-7427-5e14-95b6-25e54c83b8df",
+  "source": "tai_blog"
+ },
+ {
+  "id": "f578379d-3311-4718-b03f-1fc6f695d6ca",
+  "question": "How is positional encoding defined and why is it added to token embeddings in the GPT-2 implementation described (Part 2)?",
+  "docId": "eb172485-8ebb-5ba5-b761-9183729b73c4",
+  "source": "tai_blog"
+ },
+ {
+  "id": "4ff358e1-f7b0-46a4-b781-3307c95e77d0",
+  "question": "How does LoHa (LoHaLow-Rank Hadamard Product) differ from LoRA in parameterization, and what communication or performance benefits does it claim for federated learning (FedPara/pFedPara)?",
+  "docId": "da20756e-e9cc-56a0-ae84-dbb2442ab33e",
+  "source": "peft"
+ },
+ {
+  "id": "2ef7a383-24c3-4aaf-9406-1ce80693cf0e",
+  "question": "How can I deploy a Hugging Face BERT uncased model as a FastAPI/uvicorn server in Kubernetes using a Docker image (example deployment.yaml and minikube commands) for scalable model serving?",
+  "docId": "d72b4670-84f0-54a3-b259-7eb7f218674e",
+  "source": "tai_blog"
+ },
+ {
+  "id": "2b22bde6-bb6e-43ff-b832-f9416b4fbe10",
+  "question": "What is the main contribution of the Vision Transformer (ViT) paper and how does ViT compare to convolutional neural networks for image classification when pre-trained on large datasets?",
+  "docId": "8a0cb371-c565-534c-92ed-23e696fb175e",
+  "source": "transformers"
+ },
+ {
+  "id": "d2a292f4-00b5-48d2-a5d2-f0ae13b19933",
+  "question": "How does the Feynman Technique work and what are its four steps for learning a topic effectively?",
+  "docId": "b6dfdda7-4121-5f74-a088-4cf22f89ad62",
+  "source": "tai_blog"
+ },
+ {
+  "id": "ee6c17c3-ff5b-4117-a255-929b611535c1",
+  "question": "How can I stream token-by-token responses from a chat model using LangChain in both synchronous and asynchronous Python code, and what method should I use to stream events for multi-step LLM applications?",
+  "docId": "72546950-a7af-5d2b-aa5e-c2e466595b60",
+  "source": "langchain"
+ },
+ {
+  "id": "73a1a3b3-05c0-430a-ab3e-b943b73f118e",
+  "question": "What downstream NLP tasks can GraphRAG be applied to besides CSQA and information retrieval, and how does it benefit each (fact verification, link prediction, dialogue systems, recommender systems)?",
+  "docId": "2c241c11-8069-5ef1-b130-23b8a3d3c192",
+  "source": "Arxiv: 2408.08921"
+ },
+ {
+  "id": "0b6b3455-00aa-4177-97b5-b9b44d0573ff",
+  "question": "How does autoregressive generation work when using Large Language Models, and what determines when the model stops generating text?",
+  "docId": "35ce31f6-85f1-53b4-a5c3-4aae023b2bb3",
+  "source": "transformers"
+ },
+ {
+  "id": "89e9b74a-4c5c-4f76-8ccf-89dea25e0793",
+  "question": "How does adding D_g context to M_b (D_gM_b) affect the model's average performance across NQ, TriviaQA, HotpotQA, and ASQA compared to the baseline M_b?",
+  "docId": "a052691e-e895-5a0c-bd95-92dfa299124b",
+  "source": "Arxiv: 2407.01219"
+ },
+ {
+  "id": "352a89fa-78f8-4a23-90f8-12d55166fa05",
+  "question": "How do you create a few-shot prompt template in LangChain using a PromptTemplate formatter and a list of example dictionaries?",
+  "docId": "99ba8437-6a42-5132-921d-00a6b54f6394",
+  "source": "langchain"
+ },
+ {
+  "id": "84507b29-0fd0-4d4f-9721-e402544f08fb",
+  "question": "What are the three main types of moderation (input, output, and custom) described for using the Moderation API, and what are typical use cases for input moderation?",
+  "docId": "66f3ee6f-ebdd-5ceb-bd24-eec1d2f10e4c",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "e5848ca9-b2ae-4e69-b1dc-86e4727c1285",
+  "question": "How can a gate function f(y|c) be formulated using a pre-trained language model and a natural language prompt, and what types of prompts are explored (including the role of zero-shot prompts)?",
+  "docId": "3acfaf33-7a75-5dd9-ad1c-0454051e54b1",
+  "source": "Arxiv: 2407.21712"
+ },
+ {
+  "id": "7553a6bd-d081-40fe-8b90-83b021e2b3bd",
+  "question": "What are recommended free resources and frameworks to get started in AI/GenAI security without needing a highly technical background?",
+  "docId": "b48d0f03-d6cf-5dcd-b467-639baa7f3327",
+  "source": "tai_blog"
+ },
+ {
+  "id": "bcada67b-352a-41f4-92b2-bcdaceb2b6ae",
+  "question": "Which references discuss hallucination detection or surveys on hallucination in large language models?",
+  "docId": "864b58c0-bdee-5f6e-bf26-1073b40a8e4e",
+  "source": "Arxiv: 2407.01219"
+ },
+ {
+  "id": "df88de64-00e6-4a02-b441-0c5be04322e1",
+  "question": "Which evaluation frameworks, their targets, and retrieval/generation metrics are listed in Table 1 for assessing Retrieval-Augmented Generation (RAG) systems, and can you give examples including the tools, benchmarks, research works, their evaluation times, targets, and whether they use LLM judges, classifiers, or other methods?",
+  "docId": "68bbf5f1-d25e-54ef-bd95-7b9cceb1d710",
+  "source": "Arxiv: 2405.07437"
+ },
+ {
+  "id": "dc069f6c-4aad-45bd-aea1-af13c30e1a36",
+  "question": "How can I build a Visual Question Answering (VQA) system using Hugging Face open-source models, including setup, loading models/processors, and preparing image and text inputs?",
+  "docId": "35bdb434-3119-54ed-88fe-42db3ce37f9d",
+  "source": "tai_blog"
+ },
+ {
+  "id": "0574ba15-6d4c-4f18-8f07-b2a4e4c4c2e4",
+  "question": "How does the proposed binary knowledge gate mechanism RAGate decide when to use external knowledge in a conversational system, and what benefits does it provide compared to always augmenting with knowledge?",
+  "docId": "0ff9d5c5-884c-54d9-839f-cb488f63d1bf",
+  "source": "Arxiv: 2407.21712"
+ },
+ {
+  "id": "ea2cc4d0-62af-4788-9574-5ac7a727c1f9",
+  "question": "What parameter sizes are the Gemma2 models released in, and what attention mechanism requirement affects using typical kv caching?",
+  "docId": "ff9ef9b0-4004-5570-8bc7-d68be3b2ac3c",
+  "source": "transformers"
+ },
+ {
+  "id": "f7d558e2-8fcc-4021-8b03-bf89216b53cf",
+  "question": "What is Pinecone and what features does it offer for developers using vector search (including its free tier limits and advanced capabilities)?",
+  "docId": "bce3b145-74cf-56ce-b9cc-121d9294b0e8",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "b9685bbc-280f-461e-b496-51023089e3bf",
+  "question": "What major package dependency change was completed in LangChain v0.2.0 regarding langchain and langchain-community, and how will deprecated imports be handled going forward?",
+  "docId": "b4e13b0d-e80c-517d-9011-4d84cfc1f7b3",
+  "source": "langchain"
+ },
+ {
+  "id": "e77c6d6a-5587-4189-bbb9-a9d190d72cdf",
+  "question": "Which PEFT adapters and advanced PEFT features are known to work or not work correctly when using torch.compile for training and inference?",
+  "docId": "c0ab27f5-e58a-521f-8ea3-199d5cae6537",
+  "source": "peft"
+ },
+ {
+  "id": "4b92e790-34a9-4b78-b41a-ba346267ae34",
+  "question": "How did key events like IBM Watson in 2011 and DeepMind’s AlphaGo in 2016 influence the frequency and focus of AI-themed TED talks between 2007 and 2019?",
+  "docId": "74d0d9d6-f26c-593c-a2a5-68942fd9b81c",
+  "source": "tai_blog"
+ },
+ {
+  "id": "034af346-af18-478f-b60b-51a441bef2e6",
+  "question": "How can I prevent a chat model from setting the user_id argument for tools and instead inject the user_id at runtime using LangChain annotations?",
+  "docId": "d4921e3a-5bf5-593c-8e24-012cf4c2c2c1",
+  "source": "langchain"
+ },
+ {
+  "id": "85e3e067-3ce6-4272-bc50-b14d29198296",
+  "question": "How can I create a custom embedding matrix from labeled sentence pairs (similar/dissimilar) using OpenAI embeddings, and what preprocessing and inputs are required (e.g., dataset format, embedding engine, and caching)?",
+  "docId": "1df1481e-14d4-529d-92a2-30d89d2dac34",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "2dc8c937-a764-43f5-bea0-5a1c46318e2e",
+  "question": "How can map-reduce be used with LangGraph and LangChain to summarize a large web article by splitting it into sub-documents, mapping each to a summary with a chat model, and then reducing those summaries into a single global summary?",
+  "docId": "0c9a4e4b-c750-59c1-918e-c059cee447cd",
+  "source": "langchain"
+ },
+ {
+  "id": "d7db202a-b518-4e47-bee9-3a4c33f6cce3",
+  "question": "Which LlamaIndex indices require LLM calls during index building and which do not, and how do their query-time LLM call patterns differ (for SummaryIndex, TreeIndex, KeywordTableIndex, and VectorStoreIndex)?",
+  "docId": "32523c14-b112-5f1f-8c22-a7800a90ab14",
+  "source": "llama_index"
+ },
+ {
+  "id": "6c2987ed-b7b7-40dd-9039-de5c9e31f107",
+  "question": "What are the required fields for each message object when making a chat completion API call to OpenAI, and which models are example options for the `model` parameter?",
+  "docId": "4e09acf7-5b8c-5725-be56-9a15ad969181",
+  "source": "openai_cookbooks"
+ },
+ {
+  "id": "16ff54e0-892e-4d96-a3ee-c09c1fb830be",
+  "question": "What additional evaluation requirements beyond the two primary components are used to assess Retrieval-Augmented Generation (RAG) systems, and what benchmarks expand RAG evaluation to broader application scenarios?",
+  "docId": "0af0ed43-888a-5853-9a8d-79794d598fbc",
+  "source": "Arxiv: 2405.07437"
+ }
+]
