@@ -36,7 +36,8 @@ please enroll to follow the lessons.
 | `src/metadata_filtering` | Keyword metadata + filtered search on Qdrant     | [doc](docs/metadata-filtering.md)                                                                              |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
-[choosing embedding models](docs/choosing-embedding-models.md).
+[choosing embedding models](docs/choosing-embedding-models.md),
+[choosing retrieval methods](docs/choosing-retrieval-methods.md).
 
 ## Setup
 
