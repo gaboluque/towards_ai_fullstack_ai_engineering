@@ -36,6 +36,7 @@ please enroll to follow the lessons.
 | `src/metadata_filtering` | Keyword metadata + filtered search on Qdrant     | [doc](docs/metadata-filtering.md)                                                                              |
 | `src/hybrid_search`      | Hybrid search: BM25 keyword + embeddings         | [doc](docs/hybrid-search.md)                                                                                   |
 | `src/query_variation`    | Query variation: multi-step, sub-question, HyDE  | [doc](docs/query-variation.md)                                                                                 |
+| `src/reranking`          | Reranking: Cohere Rerank and an LLM reranker     | [doc](docs/reranking.md)                                                                                       |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md),
