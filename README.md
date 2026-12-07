@@ -34,6 +34,7 @@ please enroll to follow the lessons.
 | `src/llm_judge`          | LLM-as-a-judge reranking of retrieved chunks    | [doc](docs/llm-as-a-judge-ranking-chunks.md)                                                                   |
 | `src/rag_tuning`         | Measuring RAG knobs (chunk size, top-k, judge)   | [doc](docs/measuring-rag-knobs.md)                                                                             |
 | `src/metadata_filtering` | Keyword metadata + filtered search on Qdrant     | [doc](docs/metadata-filtering.md)                                                                              |
+| `src/hybrid_search`      | Hybrid search: BM25 keyword + embeddings         | [doc](docs/hybrid-search.md)                                                                                   |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md),
