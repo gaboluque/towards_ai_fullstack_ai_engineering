@@ -38,6 +38,7 @@ please enroll to follow the lessons.
 | `src/query_variation`    | Query variation: multi-step, sub-question, HyDE  | [doc](docs/query-variation.md)                                                                                 |
 | `src/reranking`          | Reranking: Cohere Rerank and an LLM reranker     | [doc](docs/reranking.md)                                                                                       |
 | `src/small_to_big`       | Small-to-big: sentence window retrieval          | [doc](docs/small-to-big.md)                                                                                    |
+| `src/fine_tuning`        | Fine-tuning GPT-4o-mini (data prep, job, costs)  | [doc](docs/gpt-4o-mini-fine-tuning.md)                                                                         |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md),
