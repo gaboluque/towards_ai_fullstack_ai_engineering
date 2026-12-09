@@ -14,3 +14,4 @@ src/chroma_db/*-*-*-*-*/
 src/lang_chain/*-*-*-*-*/
 src/more_chunks/storage/
 src/fine_tuning/data/
+src/embedding_finetune/data/

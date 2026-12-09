@@ -39,6 +39,7 @@ please enroll to follow the lessons.
 | `src/reranking`          | Reranking: Cohere Rerank and an LLM reranker     | [doc](docs/reranking.md)                                                                                       |
 | `src/small_to_big`       | Small-to-big: sentence window retrieval          | [doc](docs/small-to-big.md)                                                                                    |
 | `src/fine_tuning`        | Fine-tuning GPT-4o-mini (data prep, job, costs)  | [doc](docs/gpt-4o-mini-fine-tuning.md)                                                                         |
+| `src/embedding_finetune` | Fine-tuning an embedding model (linear adapter)  | [doc](docs/fine-tuning-embedding-models.md)                                                                    |
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md),
