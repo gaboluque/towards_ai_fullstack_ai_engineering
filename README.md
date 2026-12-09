@@ -41,7 +41,8 @@ please enroll to follow the lessons.
 
 Concept-only notes (no code): [multimodal LLMs in RAG](docs/multimodal-llms-in-rag.md),
 [choosing embedding models](docs/choosing-embedding-models.md),
-[choosing retrieval methods](docs/choosing-retrieval-methods.md).
+[choosing retrieval methods](docs/choosing-retrieval-methods.md),
+[fine-tuning 101](docs/fine-tuning-101.md).
 
 ## Setup
 
